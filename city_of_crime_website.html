@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08090c">
+<meta name="description" content="The official development page for City of Crime — an open-world urban game in development by Dark Devil JMJ.">
+<title>CITY OF CRIME | Official</title>
+<style>
+:root{--bg:#08090c;--panel:#111318;--text:#f4f4f4;--muted:#a5a7ad;--red:#e33b36;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,Helvetica,sans-serif;letter-spacing:.01em}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}
+header{position:fixed;inset:0 0 auto;z-index:20;background:linear-gradient(180deg,rgba(5,6,8,.92),rgba(5,6,8,.35));backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.06)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;letter-spacing:.12em;font-size:15px}.brand span{color:var(--red)}nav{display:flex;gap:28px;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#ddd}nav a:hover{color:var(--red)}.nav-cta{border:1px solid rgba(255,255,255,.35);padding:11px 16px;font-size:10px;letter-spacing:.15em;text-transform:uppercase}
+.hero{min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(5,6,8,.94) 0%,rgba(5,6,8,.66) 48%,rgba(5,6,8,.2) 100%),linear-gradient(0deg,#08090c 0%,transparent 28%),url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2200&q=85') center/cover}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 70% 45%,transparent 0%,rgba(0,0,0,.18) 55%,rgba(0,0,0,.55) 100%)}
+.hero-content{position:relative;z-index:2;padding:140px 0 100px;max-width:760px}.eyebrow{font-size:11px;letter-spacing:.28em;color:var(--red);font-weight:800;text-transform:uppercase;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:28px;height:2px;background:var(--red)}h1{font-size:clamp(54px,10vw,122px);line-height:.86;letter-spacing:-.065em;margin:25px 0 24px;font-weight:950}h1 em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px #f4f4f4}.hero p{max-width:500px;color:#c3c4c8;line-height:1.8;font-size:15px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}.btn{padding:16px 22px;font-size:11px;letter-spacing:.15em;font-weight:800;text-transform:uppercase;display:inline-flex;align-items:center;gap:12px;border:1px solid var(--line);transition:.25s}.btn.primary{background:var(--red);border-color:var(--red)}.btn:hover{transform:translateY(-3px);filter:brightness(1.12)}.hero-note{margin-top:60px;font-size:10px;letter-spacing:.2em;color:#888;text-transform:uppercase}
+section{padding:110px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:42px}.kicker{color:var(--red);font-size:10px;letter-spacing:.25em;font-weight:800;text-transform:uppercase}.section-title{font-size:clamp(34px,5vw,58px);letter-spacing:-.045em;margin:12px 0 0}.section-intro{max-width:430px;color:var(--muted);line-height:1.75;font-size:14px}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:stretch}.feature-image{min-height:420px;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent 60%),url('https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1200&q=85') center/cover;border:1px solid var(--line);position:relative}.image-label{position:absolute;bottom:24px;left:24px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#ddd}.about-copy{background:var(--panel);padding:clamp(25px,4vw,48px);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}.about-copy h3{font-size:28px;line-height:1.15;margin:0 0 18px}.about-copy p{color:var(--muted);line-height:1.8;font-size:14px}.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}.stat strong{display:block;font-size:22px}.stat span{display:block;color:#888;font-size:9px;letter-spacing:.12em;text-transform:uppercase;margin-top:8px}
+.features{background:#0c0d11;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature-card{padding:30px;background:#111318;border:1px solid var(--line);min-height:220px;transition:.25s}.feature-card:hover{border-color:rgba(227,59,54,.6);transform:translateY(-4px)}.num{color:var(--red);font-size:11px;letter-spacing:.2em}.feature-card h3{font-size:20px;margin:28px 0 12px}.feature-card p{font-size:13px;color:var(--muted);line-height:1.75;margin:0}
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:16px}.shot{height:300px;border:1px solid var(--line);position:relative;overflow:hidden;background-size:cover;background-position:center}.shot:first-child{background-image:linear-gradient(0deg,rgba(0,0,0,.65),transparent),url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85')}.shot:last-child{background-image:linear-gradient(0deg,rgba(0,0,0,.65),transparent),url('https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=1200&q=85')}.shot span{position:absolute;bottom:22px;left:22px;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.dev-panel{background:linear-gradient(120deg,#16171b,#0c0d10);border:1px solid var(--line);padding:clamp(28px,6vw,70px);display:flex;align-items:center;justify-content:space-between;gap:30px}.dev-panel h2{font-size:clamp(32px,5vw,60px);letter-spacing:-.05em;margin:12px 0}.dev-panel p{color:var(--muted);line-height:1.8;max-width:550px}.status{white-space:nowrap;border:1px solid rgba(227,59,54,.5);padding:13px 16px;color:#ff7772;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+footer{border-top:1px solid var(--line);padding:30px 0;color:#777;font-size:11px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-brand{color:#eee;font-weight:900;letter-spacing:.15em}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){.nav{height:66px}nav{gap:14px}nav a{font-size:9px}.nav-cta{display:none}.hero{background-position:60% center}.hero-content{padding-top:120px}.section-head{display:block}.section-intro{margin-top:18px}.about-grid,.feature-grid,.showcase{grid-template-columns:1fr}.feature-image{min-height:280px}.feature-card{min-height:180px}.shot{height:230px}.dev-panel{display:block}.status{display:inline-block;margin-top:15px}section{padding:78px 0}}
+@media(max-width:430px){nav{gap:10px}nav a{letter-spacing:.06em}.brand{font-size:12px}.hero p{font-size:14px}.actions .btn{width:100%;justify-content:center}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home">DARK DEVIL <span>JMJ</span></a>
+<nav aria-label="Main navigation"><a href="#about">Game</a><a href="#features">Features</a><a href="#showcase">Gallery</a><a href="#development">Development</a></nav>
+<a class="nav-cta" href="#development">In Development</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-content reveal">
+<div class="eyebrow">An open-world project</div>
+<h1>CITY<br><em>OF CRIME</em></h1>
+<p>A city full of possibilities. Explore the streets, take the wheel, and discover an urban world being built from the ground up.</p>
+<div class="actions"><a class="btn primary" href="#about">Discover the game <span>↗</span></a><a class="btn" href="#showcase">View concept gallery</a></div>
+<div class="hero-note">Independent game project · Dark Devil JMJ</div>
+</div></section>
+<section id="about"><div class="wrap reveal">
+<div class="section-head"><div><div class="kicker">01 / The project</div><h2 class="section-title">A city in the making.</h2></div><p class="section-intro">An ambitious open-world experience, developed step by step with a focus on atmosphere, exploration and freedom.</p></div>
+<div class="about-grid"><div class="feature-image"><div class="image-label">Urban atmosphere · Concept visual</div></div><div class="about-copy"><h3>Make your own way<br>through the city.</h3><p>City of Crime is an independent game project currently in development. The world, systems and gameplay are evolving as development continues.</p><p>This website will grow alongside the game, with future gameplay reveals, progress updates and announcements.</p><div class="stat-row"><div class="stat"><strong>OPEN</strong><span>World concept</span></div><div class="stat"><strong>ONGOING</strong><span>Development</span></div><div class="stat"><strong>JMJ</strong><span>Creator</span></div></div></div></div>
+</div></section>
+<section class="features" id="features"><div class="wrap reveal"><div class="section-head"><div><div class="kicker">02 / Experience</div><h2 class="section-title">Built around the city.</h2></div><p class="section-intro">The direction is set. Features and details may change as the project develops.</p></div>
+<div class="feature-grid"><article class="feature-card"><div class="num">01 — EXPLORE</div><h3>Urban Open World</h3><p>Discover a large city environment, streets, districts and coastal atmosphere as the world takes shape.</p></article><article class="feature-card"><div class="num">02 — DRIVE</div><h3>Behind the Wheel</h3><p>Vehicle gameplay and driving controls are part of the experience being developed.</p></article><article class="feature-card"><div class="num">03 — PLAY</div><h3>On-the-go Gameplay</h3><p>A mobile-focused project with touch controls and systems designed to evolve over time.</p></article></div>
+</div></section>
+<section id="showcase"><div class="wrap reveal"><div class="section-head"><div><div class="kicker">03 / Visual direction</div><h2 class="section-title">The city after dark.</h2></div><p class="section-intro">Atmospheric reference visuals. These are concept images, not confirmed in-game screenshots.</p></div><div class="showcase"><div class="shot"><span>Night city · Concept</span></div><div class="shot"><span>Urban skyline · Concept</span></div></div></div></section>
+<section id="development"><div class="wrap reveal"><div class="dev-panel"><div><div class="kicker">04 / Development</div><h2>Not finished.<br>Just getting started.</h2><p>City of Crime is currently in development. More gameplay, features and progress updates will be shared as they become ready. Thanks for following the journey.</p></div><div class="status">● In development</div></div></div></section>
+</main>
+<footer><div class="wrap footer-row"><div class="footer-brand">CITY OF CRIME</div><div>Created by Dark Devil JMJ</div><div>© <span id="year"></span> · All rights reserved</div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
